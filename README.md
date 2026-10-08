@@ -8,3 +8,5 @@ my first worksheet is[here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/W
 
 My second work sheet is [here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/Worksheets/worksheet_a02.ipynb)
 
+My third work sheet is [here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/Worksheets/worksheet_a03.ipynb)
+
