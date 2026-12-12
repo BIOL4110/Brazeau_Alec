@@ -13,3 +13,5 @@ My third worksheet is [here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/
 My fourth worksheet is [here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/Worksheets/worksheet_a04.ipynb)
 
 My fifth worksheet is [here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/Worksheets/worksheet_a05.ipynb)
+
+Link to my self reflection [here](https://github.com/BIOL4110/Brazeau_Alec/blob/main/SelfReflection.md)
